@@ -186,6 +186,16 @@
                 </refreshRateRange>
             </refreshRateThrottlingPoint>
         </refreshRateThrottlingMap>
+        <workDurationsThrottlingMap id="default">
+            <workDurationsThrottlingPair>
+                <thermalStatus>moderate</thermalStatus>
+                <thermalThrottlingWorkDurations>
+                    <lateWorkDuration>10500000</lateWorkDuration>
+                    <earlyWorkDuration>16600000</earlyWorkDuration>
+                    <appWorkDuration>24000000</appWorkDuration>
+                </thermalThrottlingWorkDurations>
+            </workDurationsThrottlingPair>
+        </workDurationsThrottlingMap>
     </thermalThrottling>
 
     <screenBrightnessRampFastDecrease>0.7047244</screenBrightnessRampFastDecrease>
